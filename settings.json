@@ -8,7 +8,7 @@
   "server": {
     "ip": "dsfsdfsdfsdfdsfdsew.aternos.me",
     "port": 25565,
-    "version": "1.16.5",
+    "version": "1.16.5 ",
     "try-creative": false
   },
   "position": {
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "123qwe123"
+      "password": "DarkZyroxback"
     },
     "anti-afk": {
       "enabled": true,
@@ -31,7 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        ""
+        "I'm a regular player",
+        "Subscribe to SoloPlayz!",
+        "Want Cheap Premium Server? https://discord.gg/VRMUnDkf95"
       ]
     },
     "chat-log": true,
