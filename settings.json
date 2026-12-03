@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "orvythmc.sadhost.com",
-    "port": 27778,
-    "version": "1.20.1",
+    "ip": "craftykingdom811.mcsh.gg",
+    "port": 25565,
+    "version": "1.16.5",
     "try-creative": false
   },
   "position": {
