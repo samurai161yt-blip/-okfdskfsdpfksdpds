@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "craftykingdom811.mcsh.gg",
-    "port": 25565,
+    "ip": "cuis.aternos.host",
+    "port": 27638,
     "version": "1.16.5",
     "try-creative": false
   },
